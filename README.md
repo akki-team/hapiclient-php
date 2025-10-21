@@ -4,19 +4,13 @@ An HTTP Client implementing the [HAL specification](https://tools.ietf.org/html/
 
 ## Requirements
 
-PHP 5.5 or higher
+PHP 7.2.5 or higher
 
 ## Installation
 
 Using [Composer](https://getcomposer.org/):
 ```js
 "require":{
-	 "slimpay/hapiclient":"1.0.*"
+	 "akki-team/hapiclient":"1.0.*"
 }
 ```
-
-If you are not familiar with Composer, you can download a pre-built [release](https://github.com/SlimPay/hapiclient-php/releases) with the dependencies.
-
-## Use
-
-Examples and full working snippets are available in the [HAPI Browser](https://dev.slimpay.com/hapi/browser).
