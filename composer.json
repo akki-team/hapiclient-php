@@ -1,5 +1,5 @@
 {
-    "name": "slimpay/hapiclient",
+    "name": "akki-team/hapiclient",
     "description": "An HTTP Client using HAL as the format for resources.",
     "keywords": ["http", "hal", "rest", "client", "HTTP client", "HAL client", "hapi", "hateoas"],
     "license": "MIT",
@@ -10,8 +10,9 @@
         }
     ],
     "require": {
-        "php": ">=5.4.0",
-        "guzzlehttp/guzzle": ">=5.3 <7.0"
+        "php": "^7.2.5 || ^8.0",
+        "guzzlehttp/guzzle": ">=7.10",
+        "guzzlehttp/uri-template": "^1.0"
     },
 	"require-dev": {
         "phpunit/phpunit": "4.8.*"
