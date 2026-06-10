@@ -3,6 +3,9 @@
     "description": "An HTTP Client using HAL as the format for resources.",
     "keywords": ["http", "hal", "rest", "client", "HTTP client", "HAL client", "hapi", "hateoas"],
     "license": "MIT",
+	"replace": {
+          "slimpay/hapiclient": "self.version"
+      },
     "authors": [
         {
             "name": "Youssef BEN OTHMAN",
