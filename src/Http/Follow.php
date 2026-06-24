@@ -14,7 +14,7 @@ final class Follow extends AbstractRequest implements FollowInterface
      * @param $messageBody	MessageBody	The messageBody to send with the request
      * @param $headers		array		Optional headers
      */
-    public function __construct($rel, $method = 'GET', array $urlVariables = null, MessageBody $messageBody = null, array $headers = null)
+    public function __construct($rel, $method = 'GET', ?array $urlVariables = null, ?MessageBody $messageBody = null, ?array $headers = null)
     {
         parent::__construct($method, $urlVariables, $messageBody, $headers);
         $this->rel = $rel;

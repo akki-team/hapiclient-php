@@ -26,7 +26,7 @@ final class Resource implements ResourceInterface
     private $links;
     private $embeddedResources;
     
-    public function __construct(array $state = null, array $links = null, array $embeddedResources = null)
+    public function __construct(?array $state = null, ?array $links = null, ?array $embeddedResources = null)
     {
         $this->state = (array) $state;
         $this->links = (array) $links;

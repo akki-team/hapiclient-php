@@ -26,7 +26,7 @@ final class Oauth2BasicAuthentication implements AuthenticationMethod
      * and the default scope is "api".
      */
     public function __construct($tokenEndPointUrl, $userid, $password, $scope = 'api',
-                    $grantType = 'client_credentials', ExpirableToken $token = null)
+                    $grantType = 'client_credentials', ?ExpirableToken $token = null)
     {
         $this->tokenEndPointUrl = $tokenEndPointUrl;
         $this->userid = $userid;
