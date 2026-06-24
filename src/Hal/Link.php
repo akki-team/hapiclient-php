@@ -61,7 +61,7 @@ class Link
      */
     public function isTemplated()
     {
-        return (boolean) $this->templated;
+        return (bool) $this->templated;
     }
     
     /**

@@ -14,7 +14,7 @@ abstract class AbstractRequest
      * @param $messageBody	MessageBody	The messageBody to send with the request
      * @param $headers		array		Optional headers
      */
-    protected function __construct($method = 'GET', array $urlVariables = null, MessageBody $messageBody = null, array $headers = null)
+    protected function __construct($method = 'GET', ?array $urlVariables = null, ?MessageBody $messageBody = null, ?array $headers = null)
     {
         $method = strtoupper(trim($method));
         if (!in_array($method, ['GET', 'POST', 'PUT', 'PATCH', 'DELETE'])) {

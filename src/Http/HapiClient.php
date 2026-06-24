@@ -36,7 +36,7 @@ final class HapiClient implements HapiClientInterface
             $apiUrl = null,
             $entryPointUrl = '/',
             $profile = null,
-            AuthenticationMethod $authenticationMethod = null)
+            ?AuthenticationMethod $authenticationMethod = null)
     {
         $this->apiUrl = trim($apiUrl);
         $this->entryPointUrl = trim($entryPointUrl);
@@ -147,7 +147,7 @@ final class HapiClient implements HapiClientInterface
     /**
      * {@inheritDoc}
      */
-    public function sendFollow($follow, ResourceInterface $resource = null)
+    public function sendFollow($follow, ?ResourceInterface $resource = null)
     {
         if (!$resource) {
             $resource = $this->getEntryPointResource();
